@@ -101,7 +101,8 @@
 }
 #app .viewer-launchers {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
   gap: 3px;
 }
 #app .viewer-launchers > button {
@@ -633,6 +634,8 @@
   background: #243b2b08;
   color: var(--ui-text);
   touch-action: none;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
 }
 .touch-walk-grid [data-walk='forward'] {
   grid-column: 2;
@@ -657,10 +660,6 @@
   stroke-width: 1.8;
   fill: none;
   pointer-events: none;
-}
-#app .touch-walk-grid button.is-held {
-  background: var(--ui-selected);
-  color: white;
 }
 #app #hideWalk {
   display: none;
